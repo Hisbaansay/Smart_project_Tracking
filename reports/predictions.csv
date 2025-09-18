@@ -1,0 +1,9 @@
+project,region,owner,milestone,due_date,status,progress,risk,last_update,days_remaining,on_time_prob,expected_finish,recommendation
+Battery Storage Expansion,EU,Anna,Phase Review 2,2025-09-28,In Progress,65,Medium,2025-09-15,10,0.0,,At risk: plan mitigation or adjust timeline
+Battery Storage Expansion,EU,Anna,Launch Audit,2025-10-10,Not Started,0,High,2025-09-12,22,0.0,,At risk: plan mitigation or adjust timeline
+Plant Digitization,ASIA,Ravi,Architecture Sign-off,2025-09-25,In Progress,40,Medium,2025-09-16,7,0.0,,At risk: plan mitigation or adjust timeline
+Plant Digitization,ASIA,Ravi,Phase Review 1,2025-10-05,Not Started,0,Low,2025-09-10,17,0.0,,At risk: plan mitigation or adjust timeline
+Quality Analytics Rollout,EU,Marta,Pilot Complete,2025-09-22,In Progress,80,Low,2025-09-17,4,0.0,,At risk: plan mitigation or adjust timeline
+Quality Analytics Rollout,EU,Marta,Global Rollout,2025-10-30,Not Started,0,Medium,2025-09-14,42,0.0,,At risk: plan mitigation or adjust timeline
+New Line Commissioning,ASIA,Ken,Factory Readiness,2025-09-20,In Progress,55,High,2025-09-18,2,0.0,,At risk: plan mitigation or adjust timeline
+New Line Commissioning,ASIA,Ken,Launch Audit,2025-10-15,Not Started,0,Medium,2025-09-13,27,0.0,,At risk: plan mitigation or adjust timeline

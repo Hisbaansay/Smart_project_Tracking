@@ -1,0 +1,29 @@
+{
+  "upcoming_days": 7,
+  "risk_escalate_levels": [
+    "High"
+  ],
+  "highlight_keywords": [
+    "Launch Audit",
+    "Phase Review"
+  ],
+  "forecast": {
+    "simulations": 2000,
+    "risk_profiles": {
+      "Low": {
+        "mu": 2.0,
+        "sigma": 1.0
+      },
+      "Medium": {
+        "mu": 1.2,
+        "sigma": 1.0
+      },
+      "High": {
+        "mu": 0.7,
+        "sigma": 0.8
+      }
+    },
+    "clip_min": 0.0,
+    "clip_max": 5.0
+  }
+}
